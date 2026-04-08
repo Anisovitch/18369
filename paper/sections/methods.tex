@@ -1,0 +1,150 @@
+% !TEX root = ../main.tex
+\section{Experimental Details}\label{sec:methods}
+
+\subsection*{Sample growth and preparation}
+
+The sample was grown on a 4-inch \ce{Si} wafer in a low-pressure \ac{cvd}
+reactor using ultra-pure \ce{H2} carrier gas with 10\% monogermane
+(\ce{GeH4}), 2\% disilane (\ce{Si2H6}), and tin tetrachloride (\ce{SnCl4})
+precursors, following the recipe described in Ref.~\cite{assali2022}. In brief,
+a \SI{500}{\nm}-thick \SiGeSn{0.08}{0.88}{0.04} active layer was grown at
+\SI{360}{\degreeCelsius} for \SI{1.5}{\hour} on top of a
+$\sim\SI{260}{\nm}$-thick \GeSn{0.973}{0.027} buffer layer, itself
+coherently strained on a \SI{1.6}{\um}-thick \ce{Ge} \ac{vs}. \ac{afm}
+maps ($20\times\SI{20}{\um\squared}$) yield a surface roughness of
+$\sim\SI{10}{\nm}$ (Fig.~S1a in the Supplemental Material).
+
+Three pieces were cleaved from the as-grown wafer (Table~\ref{tab:tab1}):
+(\textit{i}) an as-grown reference (sample~$A$);
+(\textit{ii}) an as-grown piece subjected to \ac{ia} (sample~$B$);
+(\textit{iii}) a piece capped with a $\sim\SI{2}{\nm}$-thick \ce{SiO2} layer
+deposited by \ac{pecvd} before \ac{ia} (sample~$C$).
+The oxide thickness was kept below \SI{3}{\nm} to avoid attenuating the
+ellipsometric signal from the underlying \SiGeSn{}{}{} layer
+(Fig.~S2 in the Supplemental Material). All three samples were also evaluated
+with a series of alternative oxide caps (\ce{Al2O3}, \ce{HfO2}), which
+yielded qualitatively identical results and are discussed in the Supplemental
+Material.
+
+\subsection*{Structural characterization}
+
+The compositional profile of sample~$A$ was measured by \ac{apt} on a
+LEAP~5000XS (Cameca) using a \SI{355}{\nm} picosecond-pulsed laser at a
+repetition rate of a few \SI{100}{\kHz}. Tip-shaped specimens were prepared
+by \ac{fib} (FEI Helios) with \ce{Ga} ion beam energies between 5 and
+\SI{30}{\kV}, following the procedure of Ref.~\cite{koelling2020}.
+\ac{hrxrd} measurements were performed on a Bruker Discover D8 equipped with
+a three-bounce \ce{Ge}(220) crystal analyzer in front of the detector to
+reduce mosaicity. \ac{rsm} measurements around the asymmetric $(224)$
+reflection were used to extract in-plane and out-of-plane lattice constants
+and to quantify the strain state, as detailed in Supplemental Material
+section~S2.
+
+\subsection*{Isothermal annealing}
+
+The \ac{ia} was performed in a Linkam THMS600 vertical cell mounted on the
+\ac{se} tool, enabling simultaneous \textit{in~situ} optical monitoring. The
+temperature protocol comprised a ramp from \SI{25}{\degreeCelsius} to
+\SI{550}{\degreeCelsius} at \SI{30}{\degreeCelsius\per\min}, with a
+\SI{1}{\min} hold at every \SI{50}{\degreeCelsius} step, followed by a
+\SI{140}{\min} isothermal hold at \SI{550}{\degreeCelsius} and a return to
+room temperature at the same rate, under a continuous \ce{N2} flow. Identical
+protocols were applied to samples~$B$ and~$C$.
+
+\subsection*{In~situ spectroscopic ellipsometry}
+
+Temperature-dependent \ac{se} was performed with a J.~A.~Woollam RC2-XI
+ellipsometer (dual rotating compensator) in the photon energy range
+\SIrange{0.5}{6.0}{\eV} at a fixed \ac{aoi} of \SI{70}{\degree}, determined
+by the geometry of the vertical heating cell. The samples, placed on
+resistive heating elements with temperature accuracy of
+$\pm\SI{0.1}{\degreeCelsius}$, were maintained under high-purity \ce{N2}
+purge. The cell-window transmission function was calibrated against a
+reference \SI{150}{\nm} thermal oxide on \ce{Si}. The incident spot on the
+$\approx\SI{2}{\cm}\times\SI{2}{\cm}$ samples subtended
+$\approx\SI{0.30}{\cm}\times\SI{2.0}{\cm}$ at the nominal \ac{aoi}, and
+data $(\Psi, \Delta)$ were recorded every \SI{10}{\second}.
+
+The complex pseudo-dielectric function $\langle\tilde{\varepsilon}\rangle =
+\langle\varepsilon_1\rangle + i\langle\varepsilon_2\rangle$ was extracted
+from the raw data. The analysis is focused on the spectral range
+\SIrange{1.5}{5.5}{\eV}, where the penetration depth in \SiGeSn{}{}{} does
+not exceed \SI{50}{\nm}, rendering the measurement surface-sensitive.
+Interband \ac{cp} parameters ($E_1$, $E_1+\Delta_1$, and $E_2$) were
+extracted by fitting the second derivative of $\langle\varepsilon_2\rangle$
+to the standard \ac{cppb} lineshape~\cite{Aspnes1983,fujiwara2007}:
+%
+\begin{equation}
+    \label{eqn:lineshape}
+    \frac{d^2\epsilon}{d\omega^2} = \begin{cases}
+        n(n-1)Ae^{i\phi}\left(\omega - E_j + i\Gamma\right)^{n-2}
+            & \text{if } n\neq 0, \\[4pt]
+        Ae^{i\phi}\left(\omega - E_j + i\Gamma\right)^{-2}
+            & \text{if } n = 0,
+    \end{cases}
+\end{equation}
+%
+\noindent where $E_j$ is the \ac{cp} energy, $\Gamma$ the broadening, $A$ the
+oscillator strength, and $\phi$ quantifies mixing between adjacent \acp{cp}
+arising from excitonic effects. The exponent $n$ takes values $-0.5$, $0$,
+$0.5$, or $-1$ for one-, two-, three-dimensional, or excitonic interactions,
+respectively.
+
+\subsection*{Electrical characterization}
+
+\ac{tlm} devices were fabricated to quantify the effect of passivation and
+annealing on the ohmic contact properties of the \SiGeSn{}{}{} film. The
+process began with spin-coating of lift-off resist \quot{LOR~5A} (soft-baked
+at \SI{150}{\degreeCelsius} for \SI{7}{\min}), followed by \quot{AZ~5214}
+photoresist (baked at \SI{150}{\degreeCelsius} for \SI{50}{\second}).
+After pattern exposure and development in \quot{AZ726}, \ce{Ti}/\ce{Au}
+(\SI{5}{\nm}/\SI{60}{\nm}) contacts were deposited and lifted off. The \ac{tlm}
+structures consist of eight rectangular contacts with gap spacings~$d_s$
+ranging from \SIrange{10}{150}{\um}. Current--voltage characteristics were
+measured using a Keithley 4200A-SCS parameter analyzer connected to a
+homebuilt probe station, with a drain bias swept from \SI{-10}{\volt} to
+\SI{+10}{\volt}. The total resistance $R_T$ was extracted as a function of
+$d_s$ (Fig.~\ref{fig:fig4_DarkCurrent}c); linear regression yielded the
+contact resistance $R_c$, sheet resistance $R_{sh}$, and specific contact
+resistivity $\rho_c$ for each sample.
+
+% ─────────────────────────────────────────────────────────────────────────────
+% Table 1
+\begin{table*}[htb]
+  \caption{Sample list with thermal treatments and structural and electrical
+           parameters extracted from \ac{rsm} and \ac{tlm} measurements.}
+  \label{tab:tab1}
+  \setlength{\tabcolsep}{7pt}
+  \renewcommand{\arraystretch}{2.2}
+  \begin{tabular}{@{}ccccccccc@{}}
+    \toprule\midrule
+    \makecell{\SiGeSn{x}{1-x-y}{y}\\Sample} &
+    $y/x$ &
+    \makecell{Thermal\\treatment} &
+    \makecell{Residual strain\\(\%)} &
+    \makecell{$a_\parallel$\\(\AA)} &
+    \makecell{$a_\perp$\\(\AA)} &
+    \makecell{$R_c$\\$(\Omega)$} &
+    \makecell{$\rho_c$\\$(\Omega\cdot\text{cm}^2)$} &
+    \makecell{$R_{sh}$\\$(\Omega/\square)$} \\
+    \midrule
+
+    \makecell{Sample $A$\\(no cap)} & $0.5$ &
+    as-grown & $-0.36$ &
+    \makecell{$5.762$} & \makecell{$5.796$} &
+    1227 & 0.291 & 2960 \\
+
+    \makecell{Sample $B$\\(no cap)} & $0.5$ &
+    \makecell{\SI{140}{\min} IA\\at \SI{550}{\degreeCelsius}} & $-0.15$ &
+    \makecell{$5.769$} & \makecell{$5.781$} &
+    1747 & 0.960 & 1821 \\
+
+    \makecell{Sample $C$\\\ce{SiO2} cap} & $0.5$ &
+    \makecell{\SI{140}{\min} IA\\at \SI{550}{\degreeCelsius}} & $-0.34$ &
+    \makecell{$5.763$} & \makecell{$5.795$} &
+    422 & 0.022 & 4589 \\
+
+    \midrule\bottomrule
+  \end{tabular}
+\end{table*}
+% ─────────────────────────────────────────────────────────────────────────────

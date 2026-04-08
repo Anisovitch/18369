@@ -1,0 +1,32 @@
+% ── Alloy composition shorthand macros ────────────────────────────────────────
+%
+%  \SiGeSn{x}{1-x-y}{y}  →  Si_x Ge_{1-x-y} Sn_y  (inline superscript form)
+%  \GeSn{1-y}{y}         →  Ge_{1-y} Sn_y
+%  \SiGe{x}{1-x}         →  Si_x Ge_{1-x}
+%
+%  When called with empty arguments the bare formula is printed (no subscript).
+
+\newcommand{\SiGeSn}[3]{%
+  \ce{Si_{#1}Ge_{#2}Sn_{#3}}%
+}
+\newcommand{\SipGeSn}[3]{%
+  \ce{(Si)Ge_{#2}Sn_{#3}}%  alias for (Si)GeSn notation
+}
+\newcommand{\GeSn}[2]{%
+  \ce{Ge_{#1}Sn_{#2}}%
+}
+\newcommand{\SiGe}[2]{%
+  \ce{Si_{#1}Ge_{#2}}%
+}
+
+% ── Roman numerals ─────────────────────────────────────────────────────────────
+\newcommand{\RNum}[1]{\uppercase\expandafter{\romannumeral #1\relax}}
+
+% ── Figure and table cross-reference helpers ────────────────────────────────────
+%  \fref{label}{} prints "Fig. X"
+\newcommand{\fref}[2]{Fig.~\ref{#1}#2}
+\newcommand{\suppFigRef}[3]{Fig.~S\ref{#1}#3}
+\newcommand{\suppFigsRef}[2]{Figs.~S\ref{#1}(#2)}
+
+% ── Quotation helper ───────────────────────────────────────────────────────────
+\newcommand{\quot}[1]{\textquotedblleft #1\textquotedblright}
