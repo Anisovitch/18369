@@ -1,0 +1,42 @@
+% Lightweight acronym commands compatible with revtex4-2 (no glossaries).
+% \ac{tag}  -> abbreviation
+% \acp{tag} -> abbreviation + "s" (plurals)
+
+\makeatletter
+\newcommand{\ac}[1]{\csname acr@#1\endcsname}
+\newcommand{\acp}[1]{\csname acr@#1\endcsname{}s}
+
+\@namedef{acr@cmos}{CMOS}
+\@namedef{acr@cvd}{CVD}
+\@namedef{acr@lpcvd}{LPCVD}
+\@namedef{acr@pecvd}{PECVD}
+\@namedef{acr@lta}{LTA}
+\@namedef{acr@rta}{RTA}
+\@namedef{acr@ia}{IA}
+
+\@namedef{acr@afm}{AFM}
+\@namedef{acr@apt}{APT}
+\@namedef{acr@fib}{FIB}
+\@namedef{acr@hrxrd}{HRXRD}
+\@namedef{acr@rsm}{RSM}
+\@namedef{acr@tem}{TEM}
+\@namedef{acr@hrtem}{HRTEM}
+\@namedef{acr@stem}{STEM}
+\@namedef{acr@edsx}{EDS}
+\@namedef{acr@sims}{SIMS}
+
+\@namedef{acr@se}{SE}
+\@namedef{acr@aoi}{AOI}
+\@namedef{acr@cp}{CP}
+\@namedef{acr@cppb}{CPPB}
+
+\@namedef{acr@tlm}{TLM}
+\@namedef{acr@vs}{VS}
+\@namedef{acr@md}{MD}
+\@namedef{acr@td}{TD}
+\@namedef{acr@fwhm}{FWHM}
+
+\@namedef{acr@rheed}{RHEED}
+\@namedef{acr@peem}{PEEM}
+\@namedef{acr@leem}{LEEM}
+\makeatother

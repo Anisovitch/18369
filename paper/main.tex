@@ -1,0 +1,106 @@
+% Main entry point for the SiGeSn thermal-stability letter
+% Compile with:  pdflatex -> bibtex -> pdflatex -> pdflatex
+
+\documentclass[aps,prl,twocolumn,superscriptaddress,longbibliography]{revtex4-2}
+
+% ── Encoding & fonts ───────────────────────────────────────────────────────────
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+
+% ── Chemistry ──────────────────────────────────────────────────────────────────
+\usepackage[version=4]{mhchem}
+
+% ── Math ───────────────────────────────────────────────────────────────────────
+\usepackage{amsmath,amssymb}
+
+% ── Graphics ───────────────────────────────────────────────────────────────────
+\usepackage{graphicx}
+\usepackage{xcolor}
+
+% ── Tables ─────────────────────────────────────────────────────────────────────
+\usepackage{booktabs}
+\usepackage{makecell}
+\usepackage{array}
+
+% ── Units ──────────────────────────────────────────────────────────────────────
+\usepackage{siunitx}
+\sisetup{
+  separate-uncertainty = true,
+  range-phrase         = {--},
+  range-units          = single,
+}
+
+% ── Typography helpers ─────────────────────────────────────────────────────────
+\usepackage{hyphenat}           % \hyp{}  keeps hyphenation hints
+\usepackage{microtype}
+
+% ── Hyperlinks ─────────────────────────────────────────────────────────────────
+\usepackage[hidelinks]{hyperref}
+
+% ── Acronyms ───────────────────────────────────────────────────────────────────
+\input{macros/acronyms}
+
+% ── Custom macros ──────────────────────────────────────────────────────────────
+\input{macros/commands}
+
+% ──────────────────────────────────────────────────────────────────────────────
+\begin{document}
+
+\title{Surface Passivation as a Route to Suppress Surface-Induced Segregation
+       and Enhance the Thermal Stability of \SiGeSn{}{}{} Alloys}
+
+\author{M. R. M. Atalla}
+\affiliation{Department of Engineering Physics, École Polytechnique de Montréal,
+             Montréal, Québec H3C 3A7, Canada}
+
+\author{S. Assali}
+\affiliation{Department of Engineering Physics, École Polytechnique de Montréal,
+             Montréal, Québec H3C 3A7, Canada}
+
+\author{S. Koelling}
+\affiliation{Department of Engineering Physics, École Polytechnique de Montréal,
+             Montréal, Québec H3C 3A7, Canada}
+
+\author{A. Attiaoui}
+\affiliation{Department of Engineering Physics, École Polytechnique de Montréal,
+             Montréal, Québec H3C 3A7, Canada}
+
+\author{O. Moutanabbir}
+\email{oussama.moutanabbir@polymtl.ca}
+\affiliation{Department of Engineering Physics, École Polytechnique de Montréal,
+             Montréal, Québec H3C 3A7, Canada}
+
+\date{\today}
+
+\begin{abstract}
+The metastability of group-IV \SiGeSn{}{}{} alloys against thermal treatment is a
+fundamental obstacle to their integration into silicon-compatible photonic and
+electronic technologies. Here we demonstrate that surface-induced segregation is
+the dominant degradation mechanism when \SiGeSn{0.08}{0.88}{0.04} is annealed
+above \SI{400}{\degreeCelsius}, and that a sub-\SI{5}{\nm} oxide cap
+(\ce{SiO2}, \ce{Al2O3}, or \ce{HfO2}) is sufficient to suppress this mechanism
+entirely. Systematic \textit{ex~situ} and \textit{in~situ} characterization---
+combining \ac{rsm}, \ac{hrtem}, \ac{edsx}, \ac{apt}, \ac{se}, and \ac{tlm}
+measurements---reveals that passivation prevents bulk diffusion, restricts
+strain relaxation, and reduces the contact resistivity by more than one order of
+magnitude relative to the unpassivated case. These results establish surface
+passivation as a scalable, process-compatible strategy to stabilize metastable
+group-IV semiconductors during device fabrication.
+\end{abstract}
+
+\maketitle
+
+% ──────────────────────────────────────────────────────────────────────────────
+\input{sections/introduction}
+\input{sections/methods}
+\input{sections/results}
+\input{sections/conclusion}
+% ──────────────────────────────────────────────────────────────────────────────
+
+\begin{acknowledgments}
+The authors thank [funding agency] for financial support.
+\end{acknowledgments}
+
+\bibliography{references/references_main}
+
+\end{document}
