@@ -2,3 +2,14 @@ psets-old
 old.md
 .DS_Store
 *.lyx~
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.glo
+*.acn
+*.pdf
+*Notes.bib

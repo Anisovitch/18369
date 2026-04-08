@@ -1,3 +1,15 @@
+% ── Acronym shorthand (glossaries compatibility layer) ─────────────────────────
+%  The text uses \ac{} / \acp{} / \Ac{} / \Acp{} which are native to the
+%  `acronym' package.  We load `glossaries' instead, so we define thin wrappers.
+\newcommand{\ac}[1]{\acrshort{#1}}
+\newcommand{\Ac}[1]{\Acrshort{#1}}
+\newcommand{\acp}[1]{\acrshortpl{#1}}
+\newcommand{\Acp}[1]{\Acrshortpl{#1}}
+\newcommand{\acl}[1]{\acrlong{#1}}
+\newcommand{\Acl}[1]{\Acrlong{#1}}
+\newcommand{\acf}[1]{\acrfull{#1}}
+\newcommand{\Acf}[1]{\Acrfull{#1}}
+
 % ── Alloy composition shorthand macros ────────────────────────────────────────
 %
 %  \SiGeSn{x}{1-x-y}{y}  →  Si_x Ge_{1-x-y} Sn_y  (inline superscript form)
@@ -10,7 +22,7 @@
   \ce{Si_{#1}Ge_{#2}Sn_{#3}}%
 }
 \newcommand{\SipGeSn}[3]{%
-  \ce{(Si)Ge_{#2}Sn_{#3}}%  alias for (Si)GeSn notation
+  \ce{(Si)Ge_{#2}Sn_{#3}}%
 }
 \newcommand{\GeSn}[2]{%
   \ce{Ge_{#1}Sn_{#2}}%
@@ -18,6 +30,10 @@
 \newcommand{\SiGe}[2]{%
   \ce{Si_{#1}Ge_{#2}}%
 }
+% Lowercase aliases used in the .bbl file by the bibliography style
+\let\sigesn\SiGeSn
+\let\gesn\GeSn
+\let\sige\SiGe
 
 % ── Roman numerals ─────────────────────────────────────────────────────────────
 \newcommand{\RNum}[1]{\uppercase\expandafter{\romannumeral #1\relax}}

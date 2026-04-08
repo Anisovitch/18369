@@ -29,6 +29,9 @@
   range-phrase         = {--},
   range-units          = single,
 }
+% \square is not a standard siunitx unit; declare it as a dimensionless symbol
+% so that \SI{...}{\ohm\per\square} compiles as Ω/□
+\DeclareSIUnit\square{\ensuremath{\square}}
 
 % ── Typography helpers ─────────────────────────────────────────────────────────
 \usepackage{hyphenat}           % \hyp{}  keeps hyphenation hints
