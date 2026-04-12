@@ -1,38 +1,61 @@
 % !TEX root = ../main.tex
 \section{Conclusion}\label{sec:conclusion}
 
-We have demonstrated that surface-induced segregation is the dominant
-degradation pathway in \SiGeSn{0.08}{0.88}{0.04} alloys subjected to
-isothermal annealing at \SI{550}{\degreeCelsius}. In the absence of a cap,
-the low surface energy and near-zero equilibrium solid solubility of \ce{Sn}
-drive rapid outdiffusion to the free surface, triggering a cascade of
-damage: \ce{O} incorporation, void formation, \ce{Sn}-droplet-mediated
-nanowire growth, and full decomposition of the upper \SI{300}{\nm} of the
-layer. Depositing a sub-\SI{5}{\nm} oxide cap (\ce{SiO2}, \ce{Al2O3}, or
-\ce{HfO2}) before annealing suppresses this cascade entirely. The passivated
-sample preserves its composition, crystalline quality, and biaxial strain
-state after \SI{140}{\min} at \SI{550}{\degreeCelsius}, conditions that
-completely destroy the bare material.
+We have investigated the thermal stability of \SiGeSn{0.08}{0.88}{0.04}
+heterostructures by combining \textit{ex~situ} structural characterization
+with \textit{in~situ} spectroscopic ellipsometry across two distinct thermal
+regimes, revealing both the mechanism of degradation and its intrinsic
+kinetic threshold.
 
-The protective mechanism was validated by three complementary techniques.
-\textit{Ex~situ} (224) \ac{rsm} and \ac{hrtem}/\ac{edsx} confirm the absence
-of segregation, structural damage, and composition changes. \textit{In~situ}
-\ac{se} provides direct kinetic evidence: the interband \ac{cp} energies
-($E_1$, $E_1+\Delta_1$, $E_2$) remain fixed throughout the entire annealing
-protocol for the passivated sample, while those of the bare sample shift
-progressively within the first \SI{20}{\min} of the isothermal hold.
-\ac{tlm} electrical measurements quantify the practical benefit: the specific
-contact resistivity of the passivated-and-annealed sample is 43-fold lower
-than that of the unpassivated-and-annealed sample, reaching
-\SI{0.022}{\Omega\cdot cm\squared}.
+At \SI{550}{\degreeCelsius}, the free surface of an uncapped sample drives
+catastrophic decomposition: the low equilibrium solid solubility of \ce{Sn},
+its favorable surface segregation energetics, and its large covalent radius
+cooperate to generate a large thermodynamic driving force for Sn outdiffusion.
+The resulting cascade—liquid-Sn accumulation at the surface, oxygen
+incorporation, inverse-Kirkendall void formation, and nanowire-like Sn-droplet
+penetration into the bulk—destroys more than 60\% of the original layer
+thickness. Depositing a sub-\SI{5}{\nm} \ce{SiO2} cap before annealing
+suppresses this cascade entirely, by eliminating the surface as a thermodynamic
+sink and thereby collapsing the bulk diffusion driving force. The passivated
+layer retains its composition, lattice constants, and biaxial strain
+($\epsilon_B = -0.34$\%, identical to the as-grown $-0.36$\% within
+measurement uncertainty) after \SI{140}{\min} at \SI{550}{\degreeCelsius}.
 
-These results provide a mechanistic foundation for integrating \SiGeSn{}{}{}
-into device fabrication workflows that involve elevated-temperature steps. The
-approach is materials-agnostic---any conformal dielectric that blocks surface
-\ce{Sn} transport will be effective---and compatible with existing
-\ac{cmos}-process infrastructure. Beyond \SiGeSn{}{}{}, the strategy is
-applicable to other metastable semiconductors where surface segregation limits
-thermal budget, including high-\ce{Sn} \GeSn{}{} alloys and dilute-nitride
-III--V materials. Future work will quantify the minimum effective cap
-thickness as a function of annealing temperature and explore the role of the
-cap material's diffusion barrier properties.
+The kinetics of degradation are resolved in real time by the \textit{in~situ}
+dielectric function: the progressive blue-shift of the $L$-point \acp{cp}
+$E_1$ and $E_1+\Delta_1$ tracks the coupled depletion of near-surface \ce{Sn}
+and partial relaxation of biaxial compressive strain, while the evolution of
+the broadening parameter $\Gamma$ provides an independent, simultaneous measure
+of increasing microstructural disorder. The $L$-point spin-orbit splitting
+$\Delta_1$ offers an additional, strain-selective channel for mechanistic
+decomposition of the two contributions. For the passivated sample, all \ac{cp}
+parameters—including the surface-sensitive $E_2$ transition—remain stationary
+throughout the entire isothermal hold, providing optical confirmation of
+protection at the atomic level.
+
+Temperature-dependent \ac{cp} tracking on three passivated samples with
+systematically varied heterostructure geometries and growth temperatures
+(\SIrange{360}{370}{\degreeCelsius}) reveals a universal kink in $E_1(T)$
+and $(E_1+\Delta_1)(T)$ at $T^* \approx \SI{375}{\degreeCelsius}$: below
+$T^*$, the \acp{cp} follow the reversible Varshni red-shift expected for
+thermal lattice expansion and electron-phonon renormalization; above $T^*$,
+they deviate upward as incipient Sn clustering and thermally activated
+\ac{md} glide introduce a competing blue-shifting contribution. The
+universality of $T^*$ across samples that differ in thickness (530~nm
+to 1.5~$\mu$m), buffer geometry, and growth temperature establishes it
+as an intrinsic property of the alloy composition—the kinetic threshold
+above which the metastable \SiGeSn{}{}{} state begins to relax toward
+equilibrium.
+
+These results have direct practical implications. The 43-fold reduction in
+contact resistivity achieved by passivated annealing (\SI{0.022}
+vs.\ \SI{0.960}{\Omega\cdot cm\squared}) demonstrates that the same thermal
+budget that destroys bare \SiGeSn{}{}{} is, with surface protection, a
+beneficial contact-activation step. The approach is fully compatible with
+standard \ac{cmos} processing: sub-\SI{5}{\nm} oxide deposition by \ac{pecvd}
+is a routine step, and the results extend qualitatively to \ce{Al2O3} and
+\ce{HfO2} caps. More broadly, the \textit{in~situ} \ac{se} methodology
+demonstrated here—using CP energies, broadenings, and splittings as
+simultaneous, independent probes of composition, strain, and disorder—offers
+a general, non-destructive approach for quantifying the kinetic stability
+boundary of any metastable semiconductor alloy.

@@ -1,35 +1,39 @@
 % !TEX root = ../main.tex
 \section{Results and Discussion}\label{sec:discussion}
 
-\subsection{As-grown heterostructure characterization}
+\subsection{As-grown heterostructure characterization}\label{subsec:asgrown}
 
-The low-resolution \ac{tem} image of the as-grown
+Isolating surface- from bulk-driven degradation requires an unambiguous
+structural baseline. Cross-sectional \ac{tem} of the as-grown
 \SiGeSn{0.08}{0.88}{0.04}/\GeSn{0.973}{0.027}/\ce{Ge}\hyp{}\ac{vs}
-heterostructure is shown in \fref{fig:fig1_asgrown}{a}. A few \acp{md} are
-detected at the \GeSn{0.973}{0.027}/\ce{Ge} interface, and no \acp{td}
-are visible within the \SiGeSn{0.08}{0.88}{0.04} layer at the \ac{tem}
-imaging scale. The $3D$ \ac{apt} reconstruction of sample~$A$
-(\fref{fig:fig1_asgrown}{b}) confirms a uniform incorporation of \ce{Si}
-(4~at.\%) and \ce{Sn} (8~at.\%) across the top \SI{500}{\nm}-thick layer.
-A minor compositional gradient of less than 2\% per micrometer is
-attributable to strain-driven incorporation and diffusion during growth.
-The underlying \GeSn{}{} buffer contains an average of 2.7~at.\% \ce{Sn}.
+heterostructure (\fref{fig:fig1_asgrown}{a}) reveals high crystalline quality:
+isolated \acp{md} are confined to the \GeSn{0.973}{0.027}/\ce{Ge} interface,
+and no \acp{td} thread through the \SiGeSn{0.08}{0.88}{0.04} layer at the
+imaging scale. The absence of pre-existing threading dislocations is critical
+because it eliminates pipe diffusion through the ternary layer as a potential
+post-anneal degradation mechanism, thereby isolating the surface pathway.
+\ac{apt} (\fref{fig:fig1_asgrown}{b}) confirms compositional uniformity across
+the \SI{500}{\nm} ternary layer: \ce{Si} (8.0 at.\%) and \ce{Sn} (4.0 at.\%)
+concentrations vary by less than 2\% per micrometer—well within the
+spatial resolution of the technique—while the \SI{250}{\nm} binary buffer
+averages 2.7 at.\% \ce{Sn}.
 
-The crystalline quality of the \SiGeSn{0.08}{0.88}{0.04} layer is
-corroborated by \ac{hrxrd}. In the $(004)$ $2\theta$-$\omega$ scan
-overlaid on the \ac{rsm} (\fref{fig:fig1_asgrown}{c}), the
-\ce{Ge}\hyp{}\ac{vs} peak appears at \SI{66.07}{\degree}, while the
-\SiGeSn{0.08}{0.88}{0.04} and \GeSn{0.973}{0.027} peaks are recorded at
-\SI{65.75}{\degree} and \SI{65.62}{\degree}, respectively. Despite the
-thickness difference (\SI{500}{\nm} \textit{vs.} \SI{1500}{\nm}), the
-\ac{fwhm} values of the \SiGeSn{}{}{} and \ce{Ge}\hyp{}\ac{vs} peaks are
-comparable (\SI{0.039}{\degree} and \SI{0.028}{\degree}, respectively),
-indicating that the crystalline quality of the ternary layer is close to that
-of the underlying buffer. The \ac{rsm} peaks of both the \GeSn{}{} and
-\SiGeSn{}{}{} layers lie between the fully strained ($R = 0\%$) and fully
-relaxed ($R = 100\%$) lines, consistent with partial strain relaxation. The
-spread of diffuse scattering surrounding the \SiGeSn{}{}{} peak is attributed
-to the moderate \ac{md} density~\cite{assali2022}.
+The (224) \ac{rsm} (\fref{fig:fig1_asgrown}{c}) places the \SiGeSn{}{}{} and
+\GeSn{}{} diffraction peaks between the fully strained ($R = 0\%$) and fully
+relaxed ($R = 100\%$) reference lines, indicating partial biaxial strain
+relaxation. The in-plane and out-of-plane lattice constants extracted from a
+2D surface fit to the \ac{rsm} data (blue stars, Table~\ref{tab:tab1}) give a
+residual compressive biaxial strain of $\epsilon_B = -0.36$\% in the
+\SiGeSn{}{}{} layer. The $(004)$ $2\theta$-$\omega$ scan overlaid on the
+\ac{rsm} resolves peaks for \ce{Ge}\hyp{}\ac{vs} ($\SI{66.07}{\degree}$),
+\SiGeSn{0.08}{0.88}{0.04} ($\SI{65.75}{\degree}$), and
+\GeSn{0.973}{0.027} ($\SI{65.62}{\degree}$), with comparable \ac{fwhm}
+for the ternary layer (\SI{0.039}{\degree}) and the much thicker
+\ce{Ge}\hyp{}\ac{vs} (\SI{0.028}{\degree}), confirming that crystalline
+quality is not compromised by Sn and Si incorporation. The diffuse scattering
+halo surrounding the \SiGeSn{}{}{} peak is attributed to the moderate
+\ac{md} network at the layer's lower interface~\cite{assali2022}, consistent
+with the \ac{tem} observation.
 
 % ─────────────────────────────────────────────────────────────────────────────
 % Fig. 1
@@ -40,206 +44,490 @@ to the moderate \ac{md} density~\cite{assali2022}.
     \SiGeSn{}{}{} heterostructure.}
     (a) Low-resolution \ac{tem} image of the
     \SiGeSn{0.08}{0.88}{0.04}/\GeSn{0.97}{0.03}/\ce{Ge}\hyp{}\ac{vs}
-    stack.
-    (b) \ac{apt} 3D tip reconstruction and compositional profiles
-    for \ce{Si} (green) and \ce{Sn} (red), confirming the multilayer
-    structure.
-    (c) \ac{rsm} around the asymmetric (224) reflection of the as-grown
-    \SiGeSn{0.08}{0.88}{0.04} sample. Blue stars denote layer peak
-    positions extracted from a 2D surface fit. The $(004)$ $2\theta$-$\omega$
-    scan is overlaid (black curve).}
+    stack. \acp{md} are confined to the \GeSn{}{}/\ce{Ge} interface; no
+    \acp{td} are observed within the ternary layer.
+    (b) \ac{apt} 3D tip reconstruction and compositional depth profiles
+    for \ce{Si} (green) and \ce{Sn} (red), confirming uniform incorporation
+    across the layer stack.
+    (c) Asymmetric (224) \ac{rsm} of the as-grown sample with an overlaid
+    $(004)$ $2\theta$-$\omega$ scan (black curve). Blue stars mark the
+    \SiGeSn{}{}{} and \GeSn{}{} peak positions extracted from a 2D
+    surface fit; the dashed lines denote the fully strained and fully
+    relaxed reference trajectories.}
   \label{fig:fig1_asgrown}
 \end{figure*}
 % ─────────────────────────────────────────────────────────────────────────────
 
-\subsection{Effect of annealing: bare vs.\ passivated surface}
+\subsection{Structural impact of isothermal annealing}\label{subsec:annealing}
 
-To elucidate the role of the surface in the thermal behavior of
-\SiGeSn{}{}{}, isothermal annealing was performed on samples~$B$
-(unpassivated) and~$C$ (\ce{SiO2}-capped). Annealing of sample~$B$ at
-temperatures below \SI{400}{\degreeCelsius} for up to \SI{20}{\min} produced
-no measurable change in the layer strain, consistent with prior observations
-for \GeSn{}{} alloys of comparable composition~\cite{zaumseil2018}. However,
-extended annealing at \SI{550}{\degreeCelsius} had a dramatic and detrimental
-effect on the microstructure.
+Extended isothermal annealing at \SI{550}{\degreeCelsius} for \SI{140}{\min}
+under \ce{N2} was applied to uncapped sample~$B$ and \ce{SiO2}-passivated
+sample~$C$. Annealing below \SI{400}{\degreeCelsius} for \SI{20}{\min}
+induced no measurable strain change in either sample, consistent with prior
+reports on \GeSn{}{} alloys of comparable composition~\cite{zaumseil2018}.
+At \SI{550}{\degreeCelsius}, however, the presence or absence of the oxide
+cap determines entirely different outcomes.
 
-The \ac{hrtem} micrograph of sample~$B$ after annealing
-(\fref{fig:fig2_annealing}{a}) reveals the full extent of material
-degradation. During annealing, \ce{Sn} atoms in \SiGeSn{}{}{} segregate
-toward the free surface driven by (\textit{i}) their extremely low
-equilibrium solid solubility in the \ce{Ge} lattice ($<1$~at.\%,
-Ref.~\cite{trumbore1956}), (\textit{ii}) the low surface enthalpy of
-\ce{Sn}~\cite{barnett1985}, and (\textit{iii}) the large covalent radius of
-\ce{Sn} relative to \ce{Ge} and \ce{Si}. As \ce{Sn} accumulates at the
-surface and eventually melts, oxygen incorporates from the ambient into the
-lattice, as confirmed by the \ac{edsx} map in the lower panel of
-\fref{fig:fig2_annealing}{a}. The Kirkendall-type vacancy coalescence
-associated with \ce{Sn} out-diffusion produces voids distributed along the
-\SiGeSn{}{}{} layer~\cite{wang2013}. Liquid \ce{Sn}-rich droplets that
-re-enter the lattice create nanowire-like trails (visible in the \ac{stem}
-inset of \fref{fig:fig2_annealing}{a}), consistent with droplet-driven
-diffusion from the surface into the bulk. Accompanying these microstructural
-changes, the morphological surface instability driven by stress roughens the
-film (Fig.~S1 in the Supplemental Material).
+\subsubsection*{Uncapped sample B: catastrophic surface-initiated decomposition}
 
-Remarkably, approximately \SI{200}{\nm} of the original \SiGeSn{}{}{} layer
-remains structurally intact after annealing, while the depleted upper portion
-relaxes. The (224) \ac{rsm} of sample~$B$ (\fref{fig:fig2_annealing}{b})
-reveals an additional diffraction peak at $Q_z \approx \SI{7.06}{\per\nm}$
-(red star), consistent with a thin $\sim 1$~at.\% \ce{Sn} equilibrium
-\GeSn{}{} segregation layer at the surface. A shift of both the \GeSn{}{} and
-\SiGeSn{}{}{} peaks toward the full-relaxation line (arrows in
-\fref{fig:fig2_annealing}{b}) confirms that annealing drives additional
-strain relaxation in both layers.
+The \ac{hrtem} micrograph of sample~$B$ (\fref{fig:fig2_annealing}{a})
+reveals that more than 60\% of the original \SI{500}{\nm}
+\SiGeSn{}{}{} layer is destroyed, with damage initiating unambiguously at
+the free surface. Three thermodynamic factors cooperate to drive \ce{Sn}
+toward the surface: (\textit{i}) the equilibrium solid solubility of
+$\alpha$-\ce{Sn} in the \ce{Ge} lattice is below 1~at.\%~\cite{trumbore1956},
+creating a large chemical potential gradient that pushes supersaturated
+\ce{Sn} out of solution; (\textit{ii}) the surface energy of \ce{Sn} is lower
+than that of \ce{Ge}, making surface segregation
+thermodynamically favorable~\cite{barnett1985}; (\textit{iii}) the large
+covalent radius of \ce{Sn} (1.40~\AA\ vs.\ 1.22~\AA\ for \ce{Ge}) generates
+local elastic strain energy that is relieved by Sn migration to the
+less-constrained surface. Together, these factors produce a large positive
+driving force for Sn outdiffusion that cannot be arrested by bulk kinetics
+alone at \SI{550}{\degreeCelsius}.
 
-In stark contrast, sample~$C$ shows no evidence of \ce{Sn} outdiffusion.
-The \ac{hrtem} image of the capped sample after annealing
-(\fref{fig:fig2_annealing}{c}) reveals an intact, smooth layer with no voids,
-no oxygen pockets, and no nanowire structures. The absence of the
-$\sim 1$~at.\% \ce{Sn} peak in the corresponding (224) \ac{rsm}
-(\fref{fig:fig2_annealing}{d}) confirms that the layer composition and strain
-state are preserved to within the measurement uncertainty after \SI{140}{\min}
-at \SI{550}{\degreeCelsius}. These results unambiguously establish that the
-free surface is the gateway through which \SiGeSn{}{}{} degradation is
-initiated, and that blocking this pathway with a thin oxide cap is sufficient
-to halt the degradation cascade.
+As \ce{Sn} accumulates at the surface and locally exceeds its melting
+point (\SI{232}{\degreeCelsius}), liquid \ce{Sn} droplets form and oxidize
+upon contact with trace oxygen in the N2 ambient. The \ac{edsx} map
+(\fref{fig:fig2_annealing}{a}, lower panel) reveals oxygen incorporation
+throughout the degraded region, confirming this mechanism. The outward flux of
+\ce{Sn} creates a corresponding inward flux of vacancies (inverse Kirkendall
+effect~\cite{wang2013}), which coalesce into the voids clearly visible in the
+\ac{stem} and \ac{edsx} images. Concurrently, liquid \ce{Sn} droplets that
+are driven back into the lattice by capillary and stress gradients create
+nanowire-like defect channels; the orientation of these structures
+(\ac{stem} inset, \fref{fig:fig2_annealing}{a}) confirms unidirectional
+surface-to-bulk Sn transport. Finally, the Sn-depleted surface region
+experiences a stress-driven morphological instability (Asaro-Tiller-Grinfeld
+instability~\cite{mukherjee2021}), roughening the film on the scale visible in
+Supplementary~Fig.~S1.
+
+Approximately \SI{200}{\nm} of \SiGeSn{}{}{} survives below the degraded
+zone. The (224) \ac{rsm} of sample~$B$ (\fref{fig:fig2_annealing}{b})
+records this state: both the \GeSn{}{} and \SiGeSn{}{}{} peaks shift toward
+the full-relaxation line (red stars, arrows), while a new strong peak appears
+at $Q_z \approx \SI{7.06}{\per\nm}$ (red star), consistent with a thin
+equilibrium \GeSn{0.99}{0.01} layer at the surface—the Sn-enriched product
+of segregation. The shift from $\epsilon_B = -0.36$\% to $-0.15$\%
+(Table~\ref{tab:tab1}) reflects partial strain relaxation of the surviving
+\SiGeSn{}{}{} layer, which proceeds via \ac{md} glide once Sn depletion
+lowers the elastic energy barrier.
+
+\subsubsection*{Passivated sample C: complete structural preservation}
+
+Sample~$C$ with its \SI{2}{\nm} \ce{SiO2} cap shows no evidence of
+degradation after identical thermal exposure. The \ac{hrtem} image
+(\fref{fig:fig2_annealing}{c}) reveals a smooth, intact layer with no voids,
+no oxygen pockets, and no nanowire defects. The (224) \ac{rsm}
+(\fref{fig:fig2_annealing}{d}) is indistinguishable from the as-grown
+baseline (red and blue stars overlap), confirming that the layer composition,
+lattice constants, and biaxial strain ($\epsilon_B = -0.34$\% vs.\
+$-0.36$\% as-grown, within measurement uncertainty) are all preserved.
+Critically, the equilibrium \GeSn{0.99}{0.01} peak that dominates the
+sample~$B$ \ac{rsm} is entirely absent, proving that the nanometer-scale
+oxide layer acts as a complete kinetic barrier to \ce{Sn} surface transport.
+By suppressing the surface flux, the oxide eliminates the thermodynamic sink
+that drives the entire degradation cascade: without a low-energy surface
+reservoir, the chemical potential gradient for bulk \ce{Sn} diffusion
+collapses, and the alloy remains kinetically trapped in its metastable
+configuration.
 
 % ─────────────────────────────────────────────────────────────────────────────
 % Fig. 2
 \begin{figure*}[htb]
   \centering
-  \includegraphics[width=0.85\textwidth]{figures/Fig2_annealing_v3.png}
+  \includegraphics[width=0.85\textwidth]{figures/Fig2.png}
   \caption{\textbf{Structural characterization of the annealed \SiGeSn{}{}{}
     samples.}
-    (a) \ac{hrtem} image of sample~$B$ (no cap). Oxygen pockets
-    emanating from the surface are visible, and the \ac{edsx} map
-    (lower panel) confirms \ce{O} incorporation and void formation within
-    the lattice.
-    (b) (224) asymmetric \ac{rsm} of sample~$B$. The red star at
-    $Q_z \approx \SI{7.06}{\per\nm}$ marks the new equilibrium
-    \GeSn{0.99}{0.01} surface segregation layer; arrows indicate the
-    annealing-induced shift of the \GeSn{}{} and \SiGeSn{}{}{} peaks
-    toward the relaxation line.
-    (c) \ac{hrtem} image of sample~$C$ (\ce{SiO2} cap).
-    No segregation is observed and the layer morphology is preserved.
-    (d) (224) asymmetric \ac{rsm} of sample~$C$. The peak positions
-    (red stars) are unchanged relative to the as-grown values (blue
-    stars, reproduced from \fref{fig:fig1_asgrown}{c}), confirming
-    structural stability. Corresponding structural parameters are listed
-    in Table~\ref{tab:tab1}.}
+    (a) \ac{hrtem} image of sample~$B$ (no cap). Liquid \ce{Sn} droplets
+    accumulating at the free surface initiate decomposition; oxygen pockets
+    and voids resulting from the inverse Kirkendall effect are identified
+    in the \ac{edsx} map (lower panel). The \ac{stem} inset highlights
+    the nanowire-like defect channels whose orientation confirms
+    surface-to-bulk Sn transport.
+    (b) (224) asymmetric \ac{rsm} of sample~$B$ after annealing. Red stars
+    mark the shifted \GeSn{}{} and \SiGeSn{}{}{} peak positions (vs.\ the
+    as-grown blue stars from \fref{fig:fig1_asgrown}{c}); the new peak at
+    $Q_z \approx \SI{7.06}{\per\nm}$ identifies an equilibrium
+    \GeSn{0.99}{0.01} surface segregation layer.
+    (c) \ac{hrtem} image of sample~$C$ (\ce{SiO2} cap). Crystallinity,
+    morphology, and the cap layer are all preserved.
+    (d) (224) asymmetric \ac{rsm} of sample~$C$: peak positions (red stars)
+    are indistinguishable from the as-grown state (blue stars), and the
+    equilibrium \GeSn{}{} segregation peak is absent. Extracted structural
+    parameters are listed in Table~\ref{tab:tab1}.}
   \label{fig:fig2_annealing}
 \end{figure*}
 % ─────────────────────────────────────────────────────────────────────────────
 
-\subsection{In~situ ellipsometry: real-time monitoring of surface segregation}
+\subsection{In~situ ellipsometry: real-time dielectric fingerprint of surface
+            segregation}\label{subsec:insitu}
 
-While the \textit{ex~situ} structural data establish the \textit{outcome} of
-annealing, \textit{in~situ} \ac{se} provides access to the \textit{dynamics}
-of the process. This is possible because \ac{se} in the energy range
-\SIrange{1.5}{5.5}{\eV} probes only the top \SI{50}{\nm} of
-\SiGeSn{}{}{}, making it inherently sensitive to surface changes such as
-segregation, roughening, and compositional redistribution near the
-surface~\cite{yao1991,bruno2000,johs2001}.
+While the \textit{ex~situ} structural data establish the \textit{endpoint} of
+annealing, \textit{in~situ} \ac{se} provides access to its \textit{kinetics}
+and, more importantly, its \textit{electronic signature} in real time.
+In the spectral range \SIrange{1.5}{5.5}{\eV}, the optical penetration depth
+in \SiGeSn{}{}{} does not exceed \SI{50}{\nm}~\cite{Aspnes1983}, making the
+pseudo-dielectric function $\langle\tilde{\varepsilon}\rangle$ an inherently
+surface-sensitive probe. Any compositional or structural change within this
+shallow probed volume is immediately encoded in $\langle\varepsilon_2\rangle$
+and, with higher selectivity, in the \ac{cp} parameters extracted from its
+second derivative via the \ac{cppb} model (Eq.~\ref{eqn:lineshape}).
 
-Figures~\ref{fig:fig3_SE}(a) and (b) compare the evolution of the imaginary
-part of the pseudo-dielectric function $\langle\varepsilon_2\rangle$ during
-annealing for samples~$B$ and~$C$, respectively, at \SI{550}{\degreeCelsius}.
-For sample~$B$, $\langle\varepsilon_2\rangle$ changes continuously with
-annealing time, with the $E_1$ and $E_1+\Delta_1$ features progressively
-broadening and diminishing while the $E_2$ \ac{cp} shifts in energy. These
-changes reflect the increasing concentration of \ce{Sn} vacancies and
-structural disorder near the surface as \ce{Sn} segregates. For sample~$C$,
-by contrast, the spectral shape of $\langle\varepsilon_2\rangle$ is stable
-after the initial thermal ramp, with no progressive changes observable over
-the entire \SI{140}{\min} isothermal hold.
+\paragraph{Origin of the blue-shift of $E_1$ and $E_1+\Delta_1$.}
+The $E_1$ and $E_1+\Delta_1$ transitions in \SiGeSn{}{}{} arise from
+two-dimensional van~Hove singularities (saddle points) at the $L$ point of
+the Brillouin zone, associated with transitions along the eight equivalent
+$\langle111\rangle$ directions. Their energies are simultaneously sensitive
+to two parameters that both change during annealing of the uncapped sample~$B$:
 
-The quantitative \ac{cp} analysis---obtained from the second derivative of
-$\langle\varepsilon_2\rangle$ fitted to Eq.~\eqref{eqn:lineshape}---is
-presented in Figs.~\ref{fig:fig3_SE}(c) and (d). For sample~$B$, the $E_1$
-and $E_1+\Delta_1$ energies shift monotonically toward higher values with
-extended annealing time, consistent with a reduction in \ce{Sn} content in
-the probed near-surface volume and a progressive loss of the compressive
-biaxial strain. The $E_2$ \ac{cp}, which is particularly sensitive to surface
-conditions~\cite{yao1991,bruno2000,johs2001}, also shifts and broadens,
-providing a direct signature of surface roughening and segregation. For
-sample~$C$, all three \ac{cp} energies remain stationary within the fit
-uncertainty throughout the annealing, demonstrating that the oxide cap
-suppresses both surface and near-surface compositional changes. The gray
-guidelines in Figs.~\ref{fig:fig3_SE}(c) and (d) emphasize this contrast and
-confirm that the onset of \ac{cp} shifts in sample~$B$ occurs within the
-first \SI{20}{\min} of the isothermal hold, well before any macroscopic
-structural damage is apparent.
+\begin{enumerate}
+  \item \textit{Tin concentration}: In \SiGeSn{}{}{}, \ce{Sn} acts as a
+  strong band-gap-reducing constituent because its $\alpha$ phase has a
+  semimetallic band structure. Increasing the \ce{Sn} content lowers $E_1$
+  monotonically~\cite{attiaoui2014}. As \ce{Sn} is depleted from the
+  \SI{50}{\nm} probed volume during annealing, the local alloy
+  progressively acquires a more \ce{Ge}-like character, pushing $E_1$ and
+  $E_1+\Delta_1$ toward their binary \ce{Ge} reference values ($E_1^{\rm Ge}
+  \approx \SI{2.11}{\eV}$, $E_1^{\rm Ge}+\Delta_1 \approx \SI{2.30}{\eV}$
+  at room temperature). This is the dominant blue-shift contribution.
+
+  \item \textit{Biaxial strain relaxation}: The as-grown \SiGeSn{}{}{} layer
+  carries a compressive biaxial strain $\epsilon_B = -0.36$\%. Compressive
+  biaxial strain splits the otherwise degenerate $L$-point valence bands through
+  both a hydrostatic component (which lowers the zone-center gap and the
+  $L$-point gap by $2b_h\epsilon_B/3$, where $b_h$ is the hydrostatic
+  deformation potential) and a uniaxial shear component (which further
+  modifies the $L$-point splitting $\Delta_1$). As Sn out-diffusion depletes
+  the lattice and the layer partially relaxes from $-0.36$\% to $-0.15$\%
+  (Table~\ref{tab:tab1}), the hydrostatic red-shift is reduced, providing a
+  secondary blue-shifting contribution to $E_1$.
+\end{enumerate}
+
+Crucially, both effects act in the \textit{same} direction: they both
+blue-shift $E_1$ and $E_1+\Delta_1$. This is what makes the monotonic
+blue-shift in \fref{fig:fig3_SE}{c} such a clean signature of the
+coupled Sn-depletion and strain-relaxation process. The relative weight of
+the two contributions can in principle be disentangled: the RSM-measured strain
+change ($\Delta\epsilon_B = +0.21$\%) provides an independent
+estimate of the strain-induced blue-shift via the biaxial deformation potential
+(following the framework of Ref.~\cite{attiaoui2014}), and the residual
+blue-shift beyond that estimate is then attributable to Sn depletion alone.
+
+\paragraph{The broadening parameter $\Gamma$ as a disorder probe.}
+Beyond the CP energy, the \ac{cppb} fit also tracks the phenomenological
+broadening $\Gamma$, which is inversely proportional to the lifetime of the
+excited electronic state and grows with any source of carrier scattering:
+phonons, alloy disorder, and structural defects. During annealing of sample~$B$,
+$\Gamma$ increases progressively alongside the energy blue-shift, providing a
+complementary, independent signature of the increasing microstructural
+disorder—vacancy generation, compositional fluctuations, and incipient void
+nucleation—that accompanies Sn outdiffusion. In contrast, $\Gamma$ remains
+constant for the passivated sample~$C$, confirming that the oxide cap also
+prevents defect generation within the probed near-surface volume.
+
+\paragraph{The $L$-point spin-orbit splitting $\Delta_1$ as a strain sensor.}
+The splitting $\Delta_1 = (E_1+\Delta_1) - E_1$ at the $L$ point is modified
+by the shear component of the biaxial strain through the uniaxial deformation
+potential $b$. For (001) biaxial strain, the shear-induced splitting adds to
+the intrinsic spin-orbit contribution, so that the measured $\Delta_1$
+deviates from its relaxed value by an amount proportional to
+$\epsilon_B$~\cite{attiaoui2014}. If the blue-shifts of $E_1$ and $E_1+\Delta_1$
+were driven purely by Sn depletion (a compositional, not a structural effect),
+the splitting $\Delta_1$ would remain constant throughout annealing. A change
+in $\Delta_1$ therefore provides a direct optical signature of strain
+relaxation, independent of composition. The evolution of $\Delta_1$
+extracted from the fits in \fref{fig:fig3_SE}{c} thus offers a means to
+temporally resolve when strain begins to relax relative to when Sn first starts
+depleting the probed volume—a level of mechanistic detail that no single
+\textit{ex~situ} technique can provide.
+
+\paragraph{Isothermal evolution at $\SI{550}{\degreeCelsius}$.}
+For uncapped sample~$B$, $\langle\varepsilon_2\rangle$
+(\fref{fig:fig3_SE}{a}) changes continuously throughout the \SI{140}{\min}
+hold, and the second-derivative \ac{cp} analysis (\fref{fig:fig3_SE}{c}) shows
+that $E_1$ and $E_1+\Delta_1$ blue-shift monotonically, while $E_2$—which
+is particularly sensitive to surface morphology and contamination because it
+originates from near-zone-boundary transitions that sample shorter real-space
+length scales than the $L$-point transitions~\cite{yao1991,bruno2000}—shifts
+and broadens strongly. The onset of these shifts occurs within the first
+\SI{20}{\min} of the isothermal hold, well before the macroscopic structural
+damage evident in \ac{hrtem} (\fref{fig:fig2_annealing}{a}), demonstrating
+that \ac{se} is sensitive to the incipient atomic-scale Sn redistribution
+that precedes catastrophic decomposition.
+
+For oxide-passivated sample~$C$, $\langle\varepsilon_2\rangle$
+(\fref{fig:fig3_SE}{b}) stabilizes after the initial thermal ramp and
+remains constant throughout the isothermal hold. The \ac{cp} energies
+(\fref{fig:fig3_SE}{d}) and broadening parameters are stationary within
+fit uncertainty. The complete suppression of all spectral changes—including
+$E_2$, which would respond to even sub-monolayer surface modifications—is
+unambiguous confirmation that the oxide cap preserves the near-surface
+electronic structure of the alloy at the atomic level. Together, panels
+(c) and (d) constitute a real-time optical calorimeter of surface \ce{Sn}
+transport: the rate of change of the CP energies in sample~$B$ is a
+direct proxy for the near-surface \ce{Sn} outdiffusion flux, integrated
+over the \SI{50}{\nm} probed depth.
 
 % ─────────────────────────────────────────────────────────────────────────────
 % Fig. 3
-\begin{figure}[htb!]
+\begin{figure*}[htb]
   \centering
-  \includegraphics[width=.48\textwidth]{figures/Fig3_v2.png}
-  \caption{\textbf{In~situ \ac{se} monitoring of \SiGeSn{}{}{} annealing.}
-    Imaginary part of the pseudo-dielectric function
-    $\langle\varepsilon_2\rangle$ as a function of photon energy during
-    isothermal annealing at \SI{550}{\degreeCelsius} for sample~$B$
-    (a)~without and (b)~with the \ce{SiO2} cap. $\Delta_\text{ann}$ is the
+  \includegraphics[width=.90\textwidth]{figures/Fig3_v2.png}
+  \caption{\textbf{In~situ spectroscopic ellipsometry during isothermal
+    annealing at \SI{550}{\degreeCelsius}.}
+    (a,b) Time evolution of the imaginary part of the pseudo-dielectric
+    function $\langle\varepsilon_2\rangle$ for (a)~bare sample~$B$ and
+    (b)~\ce{SiO2}-passivated sample~$C$. $\Delta_\text{ann}$ denotes
     elapsed annealing time in minutes.
-    Second-derivative \ac{cp} analysis for
-    (c)~sample~$B$ and (d)~sample~$C$. Vertical red lines mark the fitted
-    \ac{cp} energies $E_1$, $E_1+\Delta_1$, and $E_2$ at each annealing
-    time; error bars represent the standard deviation of the fit. Gray
-    lines are guides to the eye highlighting the temporal evolution of
-    each \ac{cp}.}
+    (c,d) Second-derivative \ac{cp} analysis $d^2\langle\varepsilon_2
+    \rangle/dE^2$ for (c)~sample~$B$ and (d)~sample~$C$. Vertical colored
+    lines mark the fitted \ac{cp} energies $E_1$, $E_1+\Delta_1$, and
+    $E_2$ at each annealing snapshot; error bars are one standard deviation
+    of the fit. Gray guidelines highlight the temporal trajectory of each
+    \ac{cp}. For sample~$B$, the progressive blue-shift of $E_1$ and
+    $E_1+\Delta_1$ and the strong evolution of $E_2$ encode the real-time
+    Sn depletion and structural disorder in the near-surface volume; for
+    sample~$C$, all \ac{cp} parameters are stationary, confirming that
+    the oxide cap arrests surface-mediated atomic transport at the
+    electronic level.}
   \label{fig:fig3_SE}
-\end{figure}
+\end{figure*}
 % ─────────────────────────────────────────────────────────────────────────────
 
-\subsection{Electrical properties: contact resistivity}
+\subsection{Temperature-dependent critical points: identifying the intrinsic
+            metastability threshold}\label{subsec:tdep}
 
-The practical benefit of surface passivation is further reflected in the
-electrical properties of the \SiGeSn{}{}{} film. Figure~\ref{fig:fig4_DarkCurrent}
-shows representative \ac{tlm} data for the three samples. The total resistance
-$R_T$ is plotted as a function of contact spacing $d_s$; the linear fits
-(with 95\% confidence intervals shown as gray bands) yield the parameters
-listed in Table~\ref{tab:tab1}.
+The \textit{in~situ} isothermal measurements at \SI{550}{\degreeCelsius}
+establish that surface segregation is the active degradation mechanism
+\textit{above} a critical thermal budget. A second and more fundamental
+question is: at what temperature does the metastable \SiGeSn{}{}{} alloy
+first become thermodynamically unstable against atomic rearrangement? To
+address this, the temperature dependence of $E_1$ and $E_1+\Delta_1$ was
+tracked continuously during the heating ramp from room temperature to
+\SI{400}{\degreeCelsius} on three \ce{SiO2}-passivated \SiGeSn{}{}{} samples
+with systematically varied heterostructure geometries
+(\fref{fig:fig4_DarkCurrent}{a,b}):
 
-The contact resistivity $\rho_c$ of the unpassivated annealed sample~$B$
-(\SI{0.960}{\Omega\cdot cm\squared}) is approximately 3.3 times higher than
-that of the as-grown reference sample~$A$ (\SI{0.291}{\Omega\cdot cm\squared}).
-This increase is consistent with the microstructural damage observed by
-\ac{hrtem}: voids near the surface interrupt current flow, and \ce{Sn}
-depletion from the contact region reduces carrier concentration. The
-passivated sample~$C$, however, exhibits a $\rho_c$ of only
-\SI{0.022}{\Omega\cdot cm\squared}---a reduction of more than \textbf{one
-order of magnitude} relative to sample~$B$, and \textbf{13-fold} relative
-to sample~$A$. This dramatic improvement is attributed to two concurrent
-effects: first, the anneal activates dopants and reduces point-defect density
-in the undamaged layer; second, the absence of voids and surface segregation
-preserves a continuous, high-quality contact interface. The sheet resistance
-$R_{sh}$ of sample~$C$ (\SI{4589}{\ohm\per\square}) is higher than that of
-sample~$B$ (\SI{1821}{\ohm\per\square}), which at first appears
-counterintuitive. However, this is explained by the \ce{Sn} depletion in
-sample~$B$: the segregated \ce{Sn} forms a more conductive surface metallic
-layer that lowers $R_{sh}$ but simultaneously degrades the Schottky-barrier
-quality of the contact. The \SI{4589}{\ohm\per\square} value of sample~$C$
-thus reflects a \SiGeSn{}{}{} layer whose composition and band structure
-remain intact, whereas the low $R_{sh}$ of sample~$B$ is a signature of
-material degradation rather than an improvement.
+\begin{itemize}
+  \item \textbf{Sample C} (\SI{360}{\degreeCelsius}, \SI{530}{\nm}
+  \SiGeSn{}{}{} / \SI{250}{\nm} \GeSn{}{}):  the reference sample
+  whose composition and strain are independently quantified by \ac{apt} and
+  \ac{rsm} (Sec.~\ref{subsec:asgrown}).
+  \item \textbf{Sample D} (\SI{370}{\degreeCelsius}, \SI{600}{\nm}
+  \SiGeSn{}{}{} / \SI{260}{\nm} \GeSn{}{}): nearly identical geometry to
+  sample~$C$ but grown \SI{10}{\degreeCelsius} warmer; this pair isolates
+  the effect of growth temperature while holding composition and geometry
+  approximately fixed.
+  \item \textbf{Sample E} (\SI{360}{\degreeCelsius}, \SI{1.5}{\um}
+  \SiGeSn{}{}{} / \SI{50}{\nm} \GeSn{}{}): a substantially thicker ternary
+  layer with a much thinner binary buffer; this geometry probes whether
+  layer thickness and elastic boundary conditions alter the thermal response.
+\end{itemize}
+
+All three samples are oxide-passivated to suppress surface segregation during
+the ramp, ensuring that the measured CP evolution reflects only
+\textit{bulk} and \textit{sub-surface} processes.
+
+\paragraph{Low-temperature regime ($T \lesssim \SI{375}{\degreeCelsius}$):
+reversible thermal renormalization.}
+Below approximately \SI{375}{\degreeCelsius}, $E_1(T)$ and
+$(E_1+\Delta_1)(T)$ in all three samples follow a near-linear red-shift with
+increasing temperature (\fref{fig:fig4_DarkCurrent}{a,b}, dashed lines). This
+behavior is the expected quasi-equilibrium response of a crystalline
+semiconductor to thermal excitation and is well described by the
+Varshni~\cite{varshni1967} or Bose-Einstein~\cite{lautenschlager1987b}
+relations:
+%
+\begin{equation}
+  E_j(T) = E_j(0) - \frac{\alpha T^2}{T + \beta}
+  \qquad\text{(Varshni model)},
+  \label{eqn:varshni}
+\end{equation}
+%
+where $\alpha$ (in eV K$^{-1}$) parameterizes the overall magnitude of the
+band-gap shrinkage and $\beta$ (in K) approximates the Debye temperature.
+Two microscopic mechanisms underlie this reversible red-shift:
+(\textit{i}) \textit{thermal lattice expansion}: as the lattice constant
+increases with temperature, the band structure broadens and energy gaps
+decrease; for the $L$-point transitions, this is captured by the
+hydrostatic deformation potential $a_v + a_c$ acting on the thermally
+induced volume change; and (\textit{ii}) \textit{electron-phonon
+renormalization}: increased phonon population at higher $T$ enhances the
+Fan self-energy renormalization of electronic states, broadening the quasiparticle
+lifetime (reflected in a growing $\Gamma$) and red-shifting CP
+energies~\cite{lautenschlager1987b,emminger2020}. In the linear regime, the slope
+$dE_j/dT$ encodes the effective electron-phonon coupling strength averaged over
+the phonon density of states of the strained \SiGeSn{}{}{} alloy. The fact that all
+three samples exhibit the same slope in this regime confirms that the
+thermodynamic properties of the alloy (its deformation potentials and
+electron-phonon coupling constants) are determined by composition, not by
+layer thickness or growth temperature.
+
+Equally significant is the behavior of the splitting
+$\Delta_1(T) = (E_1+\Delta_1)(T) - E_1(T)$: it is constant within fit
+uncertainty throughout the low-temperature regime. This is expected because
+the biaxial strain state does not change reversibly with temperature
+(the thermal expansion is isotropic to first order and does not alter the
+tetragonal distortion), confirming that no irreversible strain relaxation
+occurs below \SI{375}{\degreeCelsius}.
+
+\paragraph{High-temperature regime ($T \gtrsim \SI{375}{\degreeCelsius}$):
+onset of irreversible atomic rearrangement.}
+Above approximately \SI{375}{\degreeCelsius}, the evolution of $E_1$ and
+$E_1+\Delta_1$ deviates distinctly from the low-temperature Varshni extrapolation
+(\fref{fig:fig4_DarkCurrent}{a,b}). The rate of the red-shift decreases
+measurably—or, equivalently, the measured CP energies lie \textit{above} the
+Varshni prediction—signaling the onset of a competing blue-shifting process.
+This deviation is observed in all three samples at the same transition
+temperature, despite their different growth temperatures (\SI{360}{\degreeCelsius}
+vs.\ \SI{370}{\degreeCelsius}) and radically different heterostructure geometries
+(thin-layer/thick-buffer vs.\ thick-layer/thin-buffer). The universality of the
+kink temperature is the central result of this analysis: it demonstrates that
+the deviation is an \textit{intrinsic} property of the metastable
+\SiGeSn{}{}{} alloy composition, independent of sample architecture.
+
+Two coupled microscopic processes are responsible for the blue-shifting
+contribution above \SI{375}{\degreeCelsius}:
+
+\begin{enumerate}
+  \item \textit{Onset of Sn short-range diffusion and incipient clustering}.
+  At $kT \approx \SI{56}{\meV}$ (\SI{375}{\degreeCelsius}), thermal energy
+  becomes sufficient to overcome the activation barrier for \ce{Sn} atomic
+  hopping in the strained \ce{Ge} matrix. Even with the surface blocked by
+  the oxide cap, Sn atoms begin sampling neighboring lattice sites and can
+  form short-range Sn-enriched clusters. These sub-nanometer fluctuations
+  partially deplete the surrounding matrix of \ce{Sn}, shifting the mean
+  \ce{Sn} concentration sampled by the \SI{50}{\nm}-deep \ac{se} probe
+  toward lower values, and thereby blue-shifting $E_1$. Simultaneously,
+  the formation of compositional fluctuations increases alloy disorder and
+  grows $\Gamma$—a signature already evident in the gradual broadening
+  of the CP features above the kink temperature.
+
+  \item \textit{Thermally activated MD glide and partial strain relaxation}.
+  As Sn atoms mobilize, localized elastic energy stored around oversized
+  Sn sites can be partially relieved through short-range atomic rearrangements
+  and, at the interface, through thermally activated \ac{md} glide. The
+  resulting partial relaxation of the compressive biaxial strain reduces the
+  hydrostatic red-shift and decreases the shear-induced contribution to
+  $\Delta_1$, both of which blue-shift $E_1$ relative to the Varshni
+  trajectory. This interpretation is consistent with the \ac{rsm} observation
+  that sample~$B$, annealed to \SI{550}{\degreeCelsius} without a cap,
+  undergoes additional strain relaxation from $-0.36$\% to $-0.15$\%
+  (Table~\ref{tab:tab1}). The T-dependent \ac{se} data suggest that the onset
+  of this relaxation process occurs well below \SI{550}{\degreeCelsius}, near
+  \SI{375}{\degreeCelsius}, and therefore well below the catastrophic
+  decomposition threshold.
+\end{enumerate}
+
+Crucially, both processes act cooperatively: \ce{Sn} mobilization facilitates
+strain relaxation by allowing \acp{md} to glide more easily when Sn pinning
+of dislocation cores is reduced, and strain relaxation in turn lowers the
+elastic energy barrier for further Sn diffusion. The result is a
+positive feedback loop that, once initiated near \SI{375}{\degreeCelsius},
+accelerates with increasing temperature and ultimately drives the catastrophic
+decomposition observed at \SI{550}{\degreeCelsius} when the surface is available
+as a thermodynamic sink.
+
+The onset temperature $T^* \approx \SI{375}{\degreeCelsius}$ lies slightly
+above the growth temperatures of the samples (\SIrange{360}{370}{\degreeCelsius}),
+which is physically meaningful: the growth process deliberately operates
+just below $T^*$ to kinetically trap Sn in the alloy. Annealing slightly
+above the growth temperature crosses this kinetic threshold and unlocks atomic
+rearrangement. The \textit{ex~situ} detection of this threshold by conventional
+structural techniques would require separate samples annealed at many different
+temperatures and would be susceptible to rapid-cool quench artifacts. The
+\textit{in~situ} \ac{se} approach demonstrated here detects the threshold
+continuously and non-destructively within a single thermal ramp.
 
 % ─────────────────────────────────────────────────────────────────────────────
 % Fig. 4
 \begin{figure*}[htb]
   \centering
-  \includegraphics[width=0.72\textwidth]{figures/Fig4.png}
-  \caption{\textbf{Electrical characterization of capped and uncapped
-    \SiGeSn{}{}{} after annealing.}
-    (a) Top-view optical micrograph of a representative \ac{tlm} structure
-    fabricated on sample~$A$.
-    (b) Dark current--voltage ($I$--$V$) characteristics measured between
-    adjacent \ac{tlm} contacts for samples~$A$, $B$, and~$C$.
-    (c) Total resistance $R_T$ as a function of contact spacing $d_s$
-    for the three samples. The shaded gray region represents the 95\%
-    confidence interval of the linear fit
-    $R_T = a\cdot d_s + b$; $L$ and $Z$ denote the contact overlap length
-    and device width, respectively. Fit parameters are listed in
-    Table~\ref{tab:tab1}.}
+  \includegraphics[width=0.90\textwidth]{figures/Fig4.png}
+  \caption{\textbf{Critical-point temperature dependence and electrical
+    characterization of \SiGeSn{}{}{} heterostructures.}
+    (a,b)~Temperature dependence of the (a)~$E_1$ and (b)~$E_1+\Delta_1$
+    \ac{cp} energies during the heating ramp for three oxide-passivated
+    samples:
+    sample~$C$ (\SI{360}{\degreeCelsius}, \SI{530}{\nm} \SiGeSn{}{}{} /
+    \SI{250}{\nm} \GeSn{}{}, blue circles);
+    sample~$D$ (\SI{370}{\degreeCelsius}, \SI{600}{\nm} \SiGeSn{}{}{} /
+    \SI{260}{\nm} \GeSn{}{}, green circles);
+    sample~$E$ (\SI{360}{\degreeCelsius}, \SI{1.5}{\um} \SiGeSn{}{}{} /
+    \SI{50}{\nm} \GeSn{}{}, red circles).
+    Dashed lines are Varshni fits to the low-temperature ($T <
+    \SI{375}{\degreeCelsius}$) regime; the deviation of all three samples
+    above $T^* \approx \SI{375}{\degreeCelsius}$ (vertical gray dashed line)
+    identifies the intrinsic metastability threshold of the \SiGeSn{}{}{}
+    alloy.
+    (c)~Dark current--voltage ($I$--$V$) characteristics measured at a
+    \SI{77.5}{\um} contact spacing for the as-grown (sample~$A$, black),
+    bare-annealed (sample~$B$, blue), and passivated-annealed (sample~$C$,
+    red) conditions.
+    (d)~Optical micrograph of a representative \ac{tlm} structure (inset)
+    and total resistance $R_T$ as a function of contact spacing $d_s$ for
+    samples~$A$, $B$, and~$C$. Solid lines are linear fits; the shaded
+    band represents the 95\% confidence interval. Extracted contact
+    resistivities and sheet resistances are listed in Table~\ref{tab:tab1}.}
   \label{fig:fig4_DarkCurrent}
 \end{figure*}
 % ─────────────────────────────────────────────────────────────────────────────
+
+\subsection{Electrical consequences: contact resistivity}\label{subsec:electrical}
+
+The atomistic processes described above—surface segregation, void formation,
+and compositional redistribution—have direct and measurable electrical
+consequences. \ac{tlm} measurements on samples~$A$, $B$, and~$C$
+(\fref{fig:fig4_DarkCurrent}{c,d} and Table~\ref{tab:tab1}) quantify these
+consequences for ohmic contact formation.
+
+Annealing the uncapped sample~$B$ increases $\rho_c$ from
+\SI{0.291}{\Omega\cdot cm\squared} (as-grown) to
+\SI{0.960}{\Omega\cdot cm\squared}—a 3.3-fold degradation. This increase
+reflects two concurrent effects: the current-blocking action of voids that
+interrupt carrier pathways through the \SiGeSn{}{}{} film
+(\fref{fig:fig2_annealing}{a}), and the Sn-depletion-induced reduction of
+free-carrier concentration in the contact region (since Sn acts as a
+p-type dopant in the \ce{Ge}-based matrix, its removal suppresses the local
+hole density). The $I$--$V$ characteristics of sample~$B$
+(\fref{fig:fig4_DarkCurrent}{c}) exhibit a markedly non-linear response
+at low bias compared to sample~$A$, consistent with partial Schottky
+behavior arising from the compositionally disordered contact interface.
+
+In contrast, annealing the passivated sample~$C$ \textit{improves} $\rho_c$
+by more than an order of magnitude relative to the as-grown state, reaching
+\SI{0.022}{\Omega\cdot cm\squared}—43 times lower than bare-annealed
+sample~$B$ and 13 times lower than as-grown sample~$A$. This dramatic
+improvement results from two concurrent beneficial effects of the anneal
+on the intact, undamaged layer: (\textit{i}) thermally activated dopant
+activation and redistribution (Sn and any residual impurities rearrange to
+more substitutional, electrically active positions without leaving the
+crystal), and (\textit{ii}) reduction of the point-defect density through
+annealing-induced defect annihilation, which lowers the contact interface
+trap density. The $I$--$V$ characteristics of sample~$C$
+(\fref{fig:fig4_DarkCurrent}{c}) are linear and symmetric, confirming
+true ohmic behavior at the \ce{Ti}/\ce{Au}--\SiGeSn{}{}{} interface.
+
+The sheet resistance $R_{sh}$ of sample~$C$ (\SI{4589}{\ohm\per\square})
+exceeds that of sample~$B$ (\SI{1821}{\ohm\per\square}), which is
+counterintuitive at first glance but physically transparent on reflection.
+In sample~$B$, the Sn-rich equilibrium surface layer identified in the (224)
+\ac{rsm} (\fref{fig:fig2_annealing}{b}) forms a quasi-metallic shunt path
+with high carrier density, artificially lowering $R_{sh}$. This surface
+metallic layer also explains the elevated contact resistance $R_c$ of
+sample~$B$: the \ce{Ti}/\ce{Au} contacts, rather than forming ohmic junctions
+to the \SiGeSn{}{}{} bulk, interface with this inhomogeneous, Sn-enriched
+surface film. In sample~$C$, $R_{sh}$ reflects the intact \SiGeSn{}{}{} bulk
+without any surface metallic contribution; the higher value is therefore a
+signature of a well-defined semiconductor layer with a preserved band structure,
+not of degradation.
+
+Together, the contact resistivity improvement ($\rho_c$ reduced 43-fold by
+passivation) and the dark-current linearity (\fref{fig:fig4_DarkCurrent}{c})
+establish that oxide passivation enables the anneal to function as a genuine
+contact-activation step—recovering the beneficial thermal effects of annealing
+while completely eliminating the destructive ones. These results demonstrate
+that the \SI{550}{\degreeCelsius} thermal budget required for ohmic contact
+formation and standard \ac{pecvd} passivation is fully compatible with
+\SiGeSn{}{}{} device fabrication, provided the surface is protected.

@@ -14,16 +14,30 @@ coherently strained on a \SI{1.6}{\um}-thick \ce{Ge} \ac{vs}. \ac{afm}
 maps ($20\times\SI{20}{\um\squared}$) yield a surface roughness of
 $\sim\SI{10}{\nm}$ (Fig.~S1a in the Supplemental Material).
 
-Three pieces were cleaved from the as-grown wafer (Table~\ref{tab:tab1}):
-(\textit{i}) an as-grown reference (sample~$A$);
-(\textit{ii}) an as-grown piece subjected to \ac{ia} (sample~$B$);
-(\textit{iii}) a piece capped with a $\sim\SI{2}{\nm}$-thick \ce{SiO2} layer
-deposited by \ac{pecvd} before \ac{ia} (sample~$C$).
-The oxide thickness was kept below \SI{3}{\nm} to avoid attenuating the
-ellipsometric signal from the underlying \SiGeSn{}{}{} layer
-(Fig.~S2 in the Supplemental Material). All three samples were also evaluated
-with a series of alternative oxide caps (\ce{Al2O3}, \ce{HfO2}), which
-yielded qualitatively identical results and are discussed in the Supplemental
+Five samples are discussed in this work, all cleaved from the same or
+structurally related as-grown wafers (Table~\ref{tab:tab1}):
+(\textit{i}) sample~$A$: as-grown reference, no treatment;
+(\textit{ii}) sample~$B$: as-grown, subjected to \ac{ia} without any cap;
+(\textit{iii}) sample~$C$: as-grown piece (\SI{530}{\nm} \SiGeSn{}{}{} /
+\SI{250}{\nm} \GeSn{}{}, $T_g = \SI{360}{\degreeCelsius}$) capped with a
+$\sim\SI{2}{\nm}$-thick \ce{SiO2} layer deposited by \ac{pecvd} at
+\SI{300}{\degreeCelsius}, then subjected to identical \ac{ia};
+(\textit{iv}) sample~$D$: a related structure comprising a
+\SI{600}{\nm} \SiGeSn{}{}{} layer on a \SI{260}{\nm} \GeSn{}{} buffer,
+grown at $T_g = \SI{370}{\degreeCelsius}$, capped with \ce{SiO2} and used
+for temperature-dependent \ac{cp} measurements only;
+(\textit{v}) sample~$E$: a thick (\SI{1.5}{\um}) \SiGeSn{}{}{} layer on
+a thin (\SI{50}{\nm}) \GeSn{}{} buffer, grown at $T_g = \SI{360}{\degreeCelsius}$,
+capped with \ce{SiO2} and used for temperature-dependent \ac{cp} measurements
+only.
+Samples~$D$ and~$E$ were not subjected to extended isothermal annealing at
+\SI{550}{\degreeCelsius}; their role is to assess how heterostructure geometry
+and growth temperature influence the intrinsic thermal response of the
+\SiGeSn{}{}{} alloy (Sec.~\ref{subsec:tdep}).
+The \ce{SiO2} thickness was kept below \SI{3}{\nm} to avoid
+attenuating the ellipsometric signal from the underlying \SiGeSn{}{}{} layer
+(Supplementary Fig.~S2). Results for alternative oxide caps (\ce{Al2O3},
+\ce{HfO2}) are qualitatively identical and are presented in the Supplemental
 Material.
 
 \subsection*{Structural characterization}
@@ -111,38 +125,47 @@ resistivity $\rho_c$ for each sample.
 % ─────────────────────────────────────────────────────────────────────────────
 % Table 1
 \begin{table*}[htb]
-  \caption{Sample list with thermal treatments and structural and electrical
-           parameters extracted from \ac{rsm} and \ac{tlm} measurements.}
+  \caption{\textbf{Sample list with growth conditions, thermal treatments,
+           and extracted structural and electrical parameters.}
+           Biaxial strain $\epsilon_B$ and lattice constants $a_\parallel$,
+           $a_\perp$ are extracted from asymmetric (224) \ac{rsm}; contact
+           resistivity $\rho_c$, contact resistance $R_c$, and sheet resistance
+           $R_{sh}$ are extracted from \ac{tlm} devices with \ce{Ti}/\ce{Au}
+           contacts. Samples~$D$ and~$E$ were used exclusively for
+           temperature-dependent \ac{cp} measurements and were not subjected to
+           \ac{tlm} characterization (N/A).}
   \label{tab:tab1}
-  \setlength{\tabcolsep}{7pt}
-  \renewcommand{\arraystretch}{2.2}
-  \begin{tabular}{@{}ccccccccc@{}}
+  \setlength{\tabcolsep}{5pt}
+  \renewcommand{\arraystretch}{1.8}
+  \begin{tabular}{@{}lcccccccc@{}}
     \toprule\midrule
-    \makecell{\SiGeSn{x}{1-x-y}{y}\\Sample} &
-    $y/x$ &
+    \makecell[l]{Sample\\(cap)} &
+    \makecell{$T_g$\\(\si{\degreeCelsius})} &
+    \makecell{SiGeSn / GeSn\\thickness (nm)} &
     \makecell{Thermal\\treatment} &
-    \makecell{Residual strain\\(\%)} &
+    \makecell{$\epsilon_B$\\(\%)} &
     \makecell{$a_\parallel$\\(\AA)} &
     \makecell{$a_\perp$\\(\AA)} &
-    \makecell{$R_c$\\$(\Omega)$} &
-    \makecell{$\rho_c$\\$(\Omega\cdot\text{cm}^2)$} &
-    \makecell{$R_{sh}$\\$(\Omega/\square)$} \\
+    \makecell{$\rho_c$\\(\si{\Omega\cdot cm\squared})} &
+    \makecell{$R_{sh}$\\(\si{\ohm\per\square})} \\
     \midrule
 
-    \makecell{Sample $A$\\(no cap)} & $0.5$ &
-    as-grown & $-0.36$ &
-    \makecell{$5.762$} & \makecell{$5.796$} &
-    1227 & 0.291 & 2960 \\
+    \makecell[l]{$A$ (no cap)} & 360 & 500 / 250 &
+    as-grown & $-0.36$ & 5.762 & 5.796 & 0.291 & 2960 \\
 
-    \makecell{Sample $B$\\(no cap)} & $0.5$ &
-    \makecell{\SI{140}{\min} IA\\at \SI{550}{\degreeCelsius}} & $-0.15$ &
-    \makecell{$5.769$} & \makecell{$5.781$} &
-    1747 & 0.960 & 1821 \\
+    \makecell[l]{$B$ (no cap)} & 360 & 500 / 250 &
+    \SI{140}{\min} at \SI{550}{\degreeCelsius} &
+    $-0.15$ & 5.769 & 5.781 & 0.960 & 1821 \\
 
-    \makecell{Sample $C$\\\ce{SiO2} cap} & $0.5$ &
-    \makecell{\SI{140}{\min} IA\\at \SI{550}{\degreeCelsius}} & $-0.34$ &
-    \makecell{$5.763$} & \makecell{$5.795$} &
-    422 & 0.022 & 4589 \\
+    \makecell[l]{$C$ (\ce{SiO2})} & 360 & 530 / 250 &
+    \SI{140}{\min} at \SI{550}{\degreeCelsius} &
+    $-0.34$ & 5.763 & 5.795 & 0.022 & 4589 \\
+
+    \makecell[l]{$D$ (\ce{SiO2})} & 370 & 600 / 260 &
+    CP ramp only & \multicolumn{3}{c}{not measured} & N/A & N/A \\
+
+    \makecell[l]{$E$ (\ce{SiO2})} & 360 & 1500 / 50 &
+    CP ramp only & \multicolumn{3}{c}{not measured} & N/A & N/A \\
 
     \midrule\bottomrule
   \end{tabular}
